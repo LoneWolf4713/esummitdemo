@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+@theme {
+  --color-gold: #EAB640;
+  --color-dark: #0a0a0a;
+  --font-kanzuri: 'Kanzuri', sans-serif;
+  --font-lemon: 'LemonMilk', sans-serif;
+  --font-comfortaa: 'Comfortaa';
+}
+
+@font-face {
+  font-family: 'Kanzuri';
+  src: url('./assets/fonts/Kanzuri.ttf');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'LemonMilk';
+  src: url('./assets/fonts/LEMONMILK-Bold.otf');
+  font-weight: 400;
+}
+
+body {
+  background-color: var(--color-dark);
+  color: white;
+  margin: 0;
+  overflow: hidden;
+}
+
+.landing-page-bg {
+    background-image: url('/bg.png');
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.4);
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+/* The exact class you wanted */
+.text-shine {
+  background: linear-gradient(
+    110deg, 
+    #EAB640 45%, 
+    #FFFFFF 50%, 
+    #EAB640 55%
+  );
+  background-size: 250% 100%; 
+  background-position: 100% 0; 
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
